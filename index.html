@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Dr. Herbal — Табиғи шөп шайы мен капсулалар</title>
+<meta name="description" content="Dr. Herbal табиғи шөп шайы мен капсулалары. Денсаулығыңызға қамқорлықпен. WhatsApp арқылы тапсырыс." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --cream:#FAF6EC;
+    --cream-2:#F2EBDA;
+    --green:#3F6B4C;
+    --green-deep:#2C4D37;
+    --green-soft:#6E9275;
+    --honey:#C99A3F;
+    --ink:#2C2A23;
+    --ink-soft:#5E5A4E;
+    --line:#E4DCC7;
+    --wa:#25D366;
+    --radius:22px;
+    --shadow:0 10px 30px rgba(44,77,55,.10);
+    --shadow-sm:0 4px 14px rgba(44,77,55,.08);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Manrope',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+    color:var(--ink);
+    background:var(--cream);
+    line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  .wrap{width:100%;max-width:1040px;margin:0 auto;padding:0 20px}
+  a{text-decoration:none;color:inherit}
+  .leaf-bg{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+  .leaf-bg svg{position:absolute;opacity:.07;color:var(--green)}
+
+  /* ---------- Header ---------- */
+  header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(250,246,236,.82);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px;color:var(--green-deep)}
+  .brand .dot{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;
+    background:linear-gradient(140deg,var(--green-soft),var(--green));color:#fff;font-size:18px}
+  .langtog{display:flex;background:var(--cream-2);border:1px solid var(--line);border-radius:999px;padding:3px;gap:2px}
+  .langtog button{
+    font-family:inherit;font-weight:700;font-size:13px;letter-spacing:.02em;
+    border:0;background:transparent;color:var(--ink-soft);
+    padding:6px 14px;border-radius:999px;cursor:pointer;transition:.18s;
+  }
+  .langtog button.active{background:var(--green);color:#fff;box-shadow:var(--shadow-sm)}
+
+  /* ---------- Hero ---------- */
+  .hero{position:relative;text-align:center;padding:62px 0 48px}
+  .tagline{display:inline-flex;align-items:center;gap:8px;
+    background:var(--cream-2);border:1px solid var(--line);color:var(--green-deep);
+    font-weight:600;font-size:14px;padding:7px 16px;border-radius:999px;margin-bottom:22px}
+  .hero h1{font-size:clamp(30px,6vw,50px);line-height:1.08;font-weight:800;letter-spacing:-.02em;color:var(--green-deep);max-width:18ch;margin:0 auto}
+  .hero p.sub{font-size:clamp(16px,2.4vw,19px);color:var(--ink-soft);max-width:46ch;margin:18px auto 30px}
+  .hero-cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+
+  /* ---------- Buttons ---------- */
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;
+    font-family:inherit;font-weight:700;font-size:16px;cursor:pointer;border:0;
+    padding:15px 26px;border-radius:999px;transition:transform .15s,box-shadow .15s,background .15s;white-space:nowrap}
+  .btn:hover{transform:translateY(-2px)}
+  .btn svg{width:20px;height:20px}
+  .btn-wa{background:var(--wa);color:#fff;box-shadow:0 8px 22px rgba(37,211,102,.32)}
+  .btn-wa:hover{box-shadow:0 12px 28px rgba(37,211,102,.42)}
+  .btn-out{background:transparent;color:var(--green-deep);border:1.6px solid var(--green-soft)}
+  .btn-out:hover{background:var(--cream-2)}
+  .btn-green{background:var(--green);color:#fff;box-shadow:var(--shadow-sm)}
+  .btn-green:hover{background:var(--green-deep)}
+
+  /* ---------- Section base ---------- */
+  section.block{padding:54px 0}
+  .eyebrow{text-align:center;color:var(--honey);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:13px;margin-bottom:10px}
+  .h2{text-align:center;font-size:clamp(24px,4.4vw,34px);font-weight:800;color:var(--green-deep);letter-spacing:-.01em;margin-bottom:8px}
+  .sub-c{text-align:center;color:var(--ink-soft);max-width:48ch;margin:0 auto 38px}
+
+  /* ---------- Products ---------- */
+  .products{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+  .card{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:26px;box-shadow:var(--shadow);display:flex;flex-direction:column;overflow:hidden}
+  .card::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;
+    background:linear-gradient(90deg,var(--green-soft),var(--green))}
+  .card .emoji{width:64px;height:64px;border-radius:18px;display:grid;place-items:center;font-size:34px;
+    background:var(--cream-2);margin-bottom:16px}
+  .card .media{position:relative;height:190px;border-radius:16px;overflow:hidden;margin-bottom:16px;
+    display:grid;place-items:center;background:linear-gradient(140deg,var(--c1,#EAE3CF),var(--c2,#D8E0CE))}
+  .card .media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .card .media .media-emoji{font-size:62px;filter:drop-shadow(0 4px 8px rgba(0,0,0,.12))}
+  .card .tag{position:absolute;top:10px;left:10px;z-index:2;background:rgba(255,255,255,.9);
+    color:var(--green-deep);font-size:11px;font-weight:800;letter-spacing:.04em;padding:4px 10px;border-radius:999px}
+  .card h3{font-size:20px;font-weight:800;color:var(--green-deep);margin-bottom:6px}
+  .card .desc{color:var(--ink-soft);font-size:15px;flex:1;margin-bottom:18px}
+  .price{display:flex;align-items:baseline;gap:6px;margin-bottom:18px}
+  .price .num{font-size:32px;font-weight:800;color:var(--ink)}
+  .price .cur{font-size:18px;font-weight:700;color:var(--honey)}
+
+  /* ---------- Trust ---------- */
+  .trust{background:var(--cream-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .trust-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .trust-item{text-align:center;padding:8px}
+  .trust-item .ic{width:58px;height:58px;border-radius:50%;margin:0 auto 14px;display:grid;place-items:center;
+    background:#fff;border:1px solid var(--line);color:var(--green);box-shadow:var(--shadow-sm)}
+  .trust-item .ic svg{width:26px;height:26px}
+  .trust-item h4{font-size:17px;font-weight:800;color:var(--green-deep);margin-bottom:4px}
+  .trust-item p{font-size:14px;color:var(--ink-soft)}
+
+  /* ---------- Contact ---------- */
+  .contact{text-align:center}
+  .contact-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:8px}
+  .ig-row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:18px}
+  .ig-chip{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);
+    border-radius:999px;padding:10px 18px;font-weight:600;color:var(--green-deep);box-shadow:var(--shadow-sm);transition:.15s}
+  .ig-chip:hover{transform:translateY(-2px)}
+  .ig-chip svg{width:18px;height:18px;color:var(--honey)}
+
+  /* ---------- Footer ---------- */
+  footer{background:var(--green-deep);color:#E9EFE9;padding:36px 0;text-align:center}
+  footer .fbrand{font-weight:800;font-size:18px;margin-bottom:6px}
+  footer p{color:#B9C9BC;font-size:14px}
+  footer .fig{margin-top:14px;display:flex;gap:14px;justify-content:center}
+  footer .fig a{color:#E9EFE9;font-weight:600;font-size:14px;opacity:.9}
+  footer .fig a:hover{opacity:1;text-decoration:underline}
+
+  /* ---------- Sticky mobile CTA ---------- */
+  .sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:60;display:none;
+    padding:10px 16px calc(10px + env(safe-area-inset-bottom));
+    background:rgba(250,246,236,.92);backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+  .sticky-cta .btn{width:100%}
+
+  @media(max-width:760px){
+    .products{grid-template-columns:1fr}
+    .trust-grid{grid-template-columns:1fr;gap:24px}
+    body{padding-bottom:78px}
+    .sticky-cta{display:block}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <div class="brand">
+      <span class="dot">🌿</span>
+      <span>Dr. Herbal</span>
+    </div>
+    <div class="langtog" role="group" aria-label="Language">
+      <button data-lang="kk" class="active" onclick="setLang('kk')">ҚАЗ</button>
+      <button data-lang="ru" onclick="setLang('ru')">РУС</button>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="leaf-bg">
+    <svg width="220" height="220" style="top:-40px;left:-50px" viewBox="0 0 24 24" fill="currentColor"><path d="M17 8C8 10 5.9 16.17 3.82 21.34l1.89.66.95-2.3c.48.17.98.3 1.34.3C19 20 22 3 22 3c-1 2-8 2.25-13 3.25S2 11.5 2 13.5s1.75 3.75 1.75 3.75C7 8 17 8 17 8z"/></svg>
+    <svg width="160" height="160" style="bottom:-30px;right:-30px" viewBox="0 0 24 24" fill="currentColor"><path d="M17 8C8 10 5.9 16.17 3.82 21.34l1.89.66.95-2.3c.48.17.98.3 1.34.3C19 20 22 3 22 3c-1 2-8 2.25-13 3.25S2 11.5 2 13.5s1.75 3.75 1.75 3.75C7 8 17 8 17 8z"/></svg>
+  </div>
+  <div class="wrap" style="position:relative;z-index:1">
+    <span class="tagline">🌿 <span data-i18n="tagline"></span></span>
+    <h1 data-i18n="hero_title"></h1>
+    <p class="sub" data-i18n="hero_sub"></p>
+    <div class="hero-cta">
+      <a class="btn btn-wa" id="heroWa">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.523 5.256l-.999 3.648 3.965-1.003zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+        <span data-i18n="cta_order"></span>
+      </a>
+      <a class="btn btn-out" href="#products"><span data-i18n="cta_products"></span></a>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="block" id="products">
+  <div class="wrap">
+    <div class="eyebrow" data-i18n="prod_eyebrow"></div>
+    <h2 class="h2" data-i18n="prod_title"></h2>
+    <p class="sub-c" data-i18n="prod_sub"></p>
+    <div class="products">
+      <!-- Tea: Көк шай HerbaLine-8 -->
+      <div class="card">
+        <div class="media" style="--c1:#F3E7C9;--c2:#E5D6A6">
+          <span class="tag">HerbaLine-8</span>
+          <img src="img/product-tea.jpg" alt="" onerror="this.remove()" />
+          <span class="media-emoji">🍵</span>
+        </div>
+        <h3 data-i18n="tea_name"></h3>
+        <p class="desc" data-i18n="tea_desc"></p>
+        <div class="price"><span class="num">3 000</span><span class="cur">₸</span></div>
+        <a class="btn btn-green" id="teaWa"><span data-i18n="cta_order_wa"></span></a>
+      </div>
+      <!-- Chaga: Чага адаптоген HerbaLine-14 -->
+      <div class="card">
+        <div class="media" style="--c1:#E9DCC2;--c2:#B79B6E">
+          <span class="tag">HerbaLine-14</span>
+          <img src="img/product-chaga.jpg" alt="" onerror="this.remove()" />
+          <span class="media-emoji">🍄</span>
+        </div>
+        <h3 data-i18n="chaga_name"></h3>
+        <p class="desc" data-i18n="chaga_desc"></p>
+        <div class="price"><span class="num">5 000</span><span class="cur">₸</span></div>
+        <a class="btn btn-green" id="chagaWa"><span data-i18n="cta_order_wa"></span></a>
+      </div>
+      <!-- Blueberry: Алтай көкжидегі HerbaLine-15 -->
+      <div class="card">
+        <div class="media" style="--c1:#C9CCE6;--c2:#8E8FC0">
+          <span class="tag">HerbaLine-15</span>
+          <img src="img/product-blueberry.jpg" alt="" onerror="this.remove()" />
+          <span class="media-emoji">🫐</span>
+        </div>
+        <h3 data-i18n="berry_name"></h3>
+        <p class="desc" data-i18n="berry_desc"></p>
+        <div class="price"><span class="num">5 000</span><span class="cur">₸</span></div>
+        <a class="btn btn-green" id="berryWa"><span data-i18n="cta_order_wa"></span></a>
+      </div>
+      <!-- Milk thistle: Сүт ошаған + қаңбақ сораң HerbaLine-11 -->
+      <div class="card">
+        <div class="media" style="--c1:#E3D2E6;--c2:#B98EC0">
+          <span class="tag">HerbaLine-11</span>
+          <img src="img/product-milkthistle.jpg" alt="" onerror="this.remove()" />
+          <span class="media-emoji">🌿</span>
+        </div>
+        <h3 data-i18n="milk_name"></h3>
+        <p class="desc" data-i18n="milk_desc"></p>
+        <div class="price"><span class="num">5 000</span><span class="cur">₸</span></div>
+        <a class="btn btn-green" id="milkWa"><span data-i18n="cta_order_wa"></span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST -->
+<section class="block trust">
+  <div class="wrap">
+    <div class="trust-grid">
+      <div class="trust-item">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 8C8 10 5.9 16.17 3.82 21.34l1.89.66.95-2.3c.48.17.98.3 1.34.3C19 20 22 3 22 3c-1 2-8 2.25-13 3.25S2 11.5 2 13.5s1.75 3.75 1.75 3.75C7 8 17 8 17 8z"/></svg></div>
+        <h4 data-i18n="t1_h"></h4>
+        <p data-i18n="t1_p"></p>
+      </div>
+      <div class="trust-item">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6 6 .9-4.5 4.3 1.1 6.3L12 16.8 6.4 19.5l1.1-6.3L3 8.9 9 8z"/></svg></div>
+        <h4 data-i18n="t2_h"></h4>
+        <p data-i18n="t2_p"></p>
+      </div>
+      <div class="trust-item">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 8h-3V4H3a2 2 0 00-2 2v11h2a3 3 0 006 0h6a3 3 0 006 0h2v-5l-3-4zM6 18.5A1.5 1.5 0 117.5 17 1.5 1.5 0 016 18.5zM19 9.5l1.96 2.5H17V9.5zM18 18.5A1.5 1.5 0 1119.5 17 1.5 1.5 0 0118 18.5z"/></svg></div>
+        <h4 data-i18n="t3_h"></h4>
+        <p data-i18n="t3_p"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="block contact">
+  <div class="wrap">
+    <div class="eyebrow" data-i18n="c_eyebrow"></div>
+    <h2 class="h2" data-i18n="c_title"></h2>
+    <p class="sub-c" data-i18n="c_sub"></p>
+    <div class="contact-btns">
+      <a class="btn btn-wa" id="contactWa">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.523 5.256l-.999 3.648 3.965-1.003zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+        WhatsApp
+      </a>
+      <a class="btn btn-out" id="callBtn">
+        <svg viewBox="0 0 24 24" fill="currentColor" style="width:20px;height:20px"><path d="M6.62 10.79a15.53 15.53 0 006.59 6.59l2.2-2.2a1 1 0 011.02-.24 11.36 11.36 0 003.56.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.36 11.36 0 00.57 3.56 1 1 0 01-.24 1.02l-2.21 2.21z"/></svg>
+        <span data-i18n="c_call"></span>
+      </a>
+    </div>
+    <div class="ig-row">
+      <a class="ig-chip" href="https://instagram.com/dr_herbal_example" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.43.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.43.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.7 3.7 0 01-1.38-.9 3.7 3.7 0 01-.9-1.38c-.16-.43-.36-1.06-.41-2.23C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.43-.16 1.06-.36 2.23-.41C8.42 2.17 8.8 2.16 12 2.16zm0 3.18A6.66 6.66 0 1018.66 12 6.66 6.66 0 0012 5.34zm0 10.99A4.33 4.33 0 1116.33 12 4.33 4.33 0 0112 16.33zm6.92-11.25a1.56 1.56 0 11-1.56-1.56 1.56 1.56 0 011.56 1.56z"/></svg>
+        @dr_herbal_example
+      </a>
+      <a class="ig-chip" href="https://instagram.com/herbaline_example" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.43.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.43.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.7 3.7 0 01-1.38-.9 3.7 3.7 0 01-.9-1.38c-.16-.43-.36-1.06-.41-2.23C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.43-.16 1.06-.36 2.23-.41C8.42 2.17 8.8 2.16 12 2.16zm0 3.18A6.66 6.66 0 1018.66 12 6.66 6.66 0 0012 5.34zm0 10.99A4.33 4.33 0 1116.33 12 4.33 4.33 0 0112 16.33zm6.92-11.25a1.56 1.56 0 11-1.56-1.56 1.56 1.56 0 011.56 1.56z"/></svg>
+        @herbaline_example
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="fbrand">🌿 Dr. Herbal</div>
+    <p data-i18n="footer_tag"></p>
+    <div class="fig">
+      <a href="https://instagram.com/dr_herbal_example" target="_blank" rel="noopener">@dr_herbal_example</a>
+      <a href="https://instagram.com/herbaline_example" target="_blank" rel="noopener">@herbaline_example</a>
+    </div>
+  </div>
+</footer>
+
+<!-- Sticky mobile CTA -->
+<div class="sticky-cta">
+  <a class="btn btn-wa" id="stickyWa">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.523 5.256l-.999 3.648 3.965-1.003zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+    <span data-i18n="cta_order"></span>
+  </a>
+</div>
+
+<script>
+  /* ===== Contact config — edit here if number changes ===== */
+  var PHONE = "+77001234567";          // tel:
+  var WA = "77001234567";              // wa.me (no +)
+
+  /* ===== Translations ===== */
+  var I18N = {
+    kk:{
+      tagline:"Денсаулығыңызға қамқорлықпен",
+      hero_title:"Табиғаттың күші — әр тамшысында",
+      hero_sub:"HerbaLine — табиғи шөп шайы мен өсімдік экстракт капсулалары. Өз өндірісіміз, ерекше рецептура. Ағзаңызды табиғи жолмен нығайтыңыз.",
+      cta_order:"WhatsApp арқылы тапсырыс",
+      cta_order_wa:"WhatsApp-пен тапсырыс",
+      cta_products:"Өнімдерді көру",
+      prod_eyebrow:"Біздің өнімдер",
+      prod_title:"Таңдаңыз және тапсырыс беріңіз",
+      prod_sub:"100% табиғи құрам. Тапсырыс WhatsApp немесе қоңырау арқылы қабылданады.",
+      tea_name:"Көк шай",
+      tea_desc:"Теңіз шырғанағы, жалбыз және бұрыш қосылған көк шай. Көру қабілетін арттырады, жүйкені тыныштандырып, шаршауды басады. 25 пакет × 1,5 г.",
+      chaga_name:"Чага адаптоген",
+      chaga_desc:"Қайың чагасының экстракты. Иммунитетті нығайтады, жүйке жүйесін қолдап, ас қорыту мүшелеріне жақсы әсер етеді. 30 капсула × 500 мг.",
+      berry_name:"Алтай көкжидегі",
+      berry_desc:"Алтай көкжидегінің (черника) экстракты. Көздің көру қабілетін қолдайды, антиоксидантқа бай. 30 капсула × 500 мг.",
+      milk_name:"Сүт ошаған + қаңбақ сораң",
+      milk_desc:"Сүт ошаған (расторопша) мен қаңбақ сораң экстракты. Бауырды қолдап, ағзаны тазартады. 30 капсула × 500 мг.",
+      t1_h:"100% табиғи",
+      t1_p:"Тек таза шөптер мен табиғи құрамдас бөліктер.",
+      t2_h:"Өз өндірісіміз",
+      t2_p:"Ерекше рецептура және сапалы шикізат.",
+      t3_h:"Барлық қалаларға",
+      t3_p:"Қазақстанның барлық қалаларына жеткізу.",
+      c_eyebrow:"Байланыс",
+      c_title:"Тапсырыс беру оңай",
+      c_sub:"Бізге ыңғайлы тәсілмен хабарласыңыз — кеңес беріп, тапсырысыңызды рәсімдейміз.",
+      c_call:"Қоңырау шалу",
+      footer_tag:"Денсаулығыңызға қамқорлықпен 🌿"
+    },
+    ru:{
+      tagline:"С заботой о вашем здоровье",
+      hero_title:"Сила природы — в каждой капле",
+      hero_sub:"HerbaLine — натуральный травяной чай и растительные капсулы-экстракты. Собственное производство, особая рецептура. Укрепите организм природным путём.",
+      cta_order:"Заказать в WhatsApp",
+      cta_order_wa:"Заказать в WhatsApp",
+      cta_products:"Смотреть продукты",
+      prod_eyebrow:"Наши продукты",
+      prod_title:"Выберите и закажите",
+      prod_sub:"100% натуральный состав. Заказ принимается через WhatsApp или по телефону.",
+      tea_name:"Зелёный чай",
+      tea_desc:"Зелёный чай с облепихой, мятой и перцем. Улучшает зрение, успокаивает нервную систему и снимает усталость. 25 пакетиков × 1,5 г.",
+      chaga_name:"Чага-адаптоген",
+      chaga_desc:"Экстракт берёзовой чаги. Укрепляет иммунитет, поддерживает нервную систему и благотворно влияет на ЖКТ. 30 капсул × 500 мг.",
+      berry_name:"Алтайская черника",
+      berry_desc:"Экстракт алтайской черники. Поддерживает зрение, богат антиоксидантами. 30 капсул × 500 мг.",
+      milk_name:"Расторопша + солянка холмовая",
+      milk_desc:"Экстракт расторопши и солянки холмовой. Поддерживает печень и очищает организм. 30 капсул × 500 мг.",
+      t1_h:"100% натурально",
+      t1_p:"Только чистые травы и природные компоненты.",
+      t2_h:"Собственное производство",
+      t2_p:"Особая рецептура и качественное сырьё.",
+      t3_h:"Во все города",
+      t3_p:"Доставка во все города Казахстана.",
+      c_eyebrow:"Контакты",
+      c_title:"Заказать просто",
+      c_sub:"Свяжитесь удобным способом — проконсультируем и оформим ваш заказ.",
+      c_call:"Позвонить",
+      footer_tag:"С заботой о вашем здоровье 🌿"
+    }
+  };
+
+  /* WhatsApp prefilled messages per language + product */
+  var WA_MSG = {
+    kk:{
+      general:"Сәлеметсіз бе! Өнімдеріңіз туралы білгім келеді 🌿",
+      tea:"Сәлеметсіз бе! Көк шайға (HerbaLine-8, 3 000 ₸) тапсырыс бергім келеді 🍵",
+      chaga:"Сәлеметсіз бе! Чага адаптогенге (HerbaLine-14, 5 000 ₸) тапсырыс бергім келеді 🍄",
+      berry:"Сәлеметсіз бе! Алтай көкжидегіне (HerbaLine-15, 5 000 ₸) тапсырыс бергім келеді 🫐",
+      milk:"Сәлеметсіз бе! Сүт ошаған + қаңбақ сораңға (HerbaLine-11, 5 000 ₸) тапсырыс бергім келеді 🌿"
+    },
+    ru:{
+      general:"Здравствуйте! Хочу узнать о ваших продуктах 🌿",
+      tea:"Здравствуйте! Хочу заказать зелёный чай (HerbaLine-8, 3 000 ₸) 🍵",
+      chaga:"Здравствуйте! Хочу заказать чагу-адаптоген (HerbaLine-14, 5 000 ₸) 🍄",
+      berry:"Здравствуйте! Хочу заказать алтайскую чернику (HerbaLine-15, 5 000 ₸) 🫐",
+      milk:"Здравствуйте! Хочу заказать расторопшу + солянку (HerbaLine-11, 5 000 ₸) 🌿"
+    }
+  };
+
+  var currentLang = "kk";
+
+  function waLink(key){
+    return "https://wa.me/" + WA + "?text=" + encodeURIComponent(WA_MSG[currentLang][key]);
+  }
+
+  function setLang(lang){
+    currentLang = lang;
+    document.documentElement.lang = (lang === "kk") ? "kk" : "ru";
+    var dict = I18N[lang];
+    document.querySelectorAll("[data-i18n]").forEach(function(el){
+      var key = el.getAttribute("data-i18n");
+      if(dict[key] !== undefined) el.textContent = dict[key];
+    });
+    // toggle active button
+    document.querySelectorAll(".langtog button").forEach(function(b){
+      b.classList.toggle("active", b.getAttribute("data-lang") === lang);
+    });
+    // refresh links
+    document.getElementById("heroWa").href = waLink("general");
+    document.getElementById("contactWa").href = waLink("general");
+    document.getElementById("stickyWa").href = waLink("general");
+    document.getElementById("teaWa").href = waLink("tea");
+    document.getElementById("chagaWa").href = waLink("chaga");
+    document.getElementById("berryWa").href = waLink("berry");
+    document.getElementById("milkWa").href = waLink("milk");
+    document.getElementById("callBtn").href = "tel:" + PHONE;
+  }
+
+  setLang("kk");
+</script>
+</body>
+</html>
